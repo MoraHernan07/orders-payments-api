@@ -41,7 +41,7 @@ sequenceDiagram
 
     P->>API: POST /webhooks/fake-provider (signed)
     API->>API: verify HMAC signature
-    API->>DB: BEGIN; INSERT event (dedupe); payment → succeeded; order → paid; COMMIT
+    API->>DB: BEGIN, INSERT event (dedupe), payment → succeeded, order → paid, COMMIT
     API-->>P: 200 OK
 
     P->>API: same webhook again (retry)
