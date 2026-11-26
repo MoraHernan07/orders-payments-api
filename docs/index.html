@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>orders-payments-api: a recorded run</title>
+  <meta name="description" content="Step through a real run of an orders and payments API: idempotent retries, signed webhooks, duplicate events, declined cards, refunds and race conditions.">
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip" href="#scenario">Skip to the walkthrough</a>
+
+  <header class="masthead">
+    <div class="masthead-text">
+      <h1>orders-payments-api</h1>
+      <p class="lede">Payment systems break on retries, duplicate webhooks and two clicks at once. This page replays a real run of the API through eleven of those situations, with the exact requests, responses and database rows.</p>
+    </div>
+    <nav class="masthead-links" aria-label="Project links">
+      <a href="https://github.com/MoraHernan07/orders-payments-api">Source code</a>
+      <a href="https://github.com/MoraHernan07/orders-payments-api#quick-start">Run it yourself</a>
+      <a href="https://github.com/MoraHernan07/orders-payments-api/blob/main/docs/DECISIONS.md">Design decisions</a>
+    </nav>
+  </header>
+
+  <p class="recording" id="recording"></p>
+
+  <div class="layout">
+    <aside class="index" aria-label="Situations">
+      <ol id="scenario-list"></ol>
+    </aside>
+
+    <main id="scenario" class="scenario" tabindex="-1" aria-live="polite"></main>
+  </div>
+
+  <footer class="colophon">
+    <p>Built by <a href="https://github.com/MoraHernan07">Luis Morales Hernández</a> with TypeScript, Node.js, Express, PostgreSQL and Docker. Tested with Jest and Supertest against a real database, with CI on GitHub Actions.</p>
+    <p><a href="https://www.linkedin.com/in/luismorales-web3">LinkedIn</a></p>
+  </footer>
+
+  <script src="assets/demo-data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
