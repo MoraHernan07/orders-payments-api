@@ -1,5 +1,7 @@
 # orders-payments-api
 
+**[Live walkthrough: replay a real run of the API](https://morahernan07.github.io/orders-payments-api/)**
+
 A REST API for orders and payments that handles the hard parts of real payment systems: **retries, duplicate webhooks, out-of-order events and concurrent requests**, without ever charging a customer twice.
 
 Built with **TypeScript, Node.js, Express, PostgreSQL and Docker**. Tested with **Jest + Supertest** against a real database (65 tests), with CI on GitHub Actions.
